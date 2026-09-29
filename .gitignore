@@ -1,0 +1,4 @@
+node_modules/
+resources/.env
+output/
+.DS_Store
