@@ -1,6 +1,6 @@
 Drop headshot photos of yourself here (PNG or JPG).
 
-These are sent to the AI as reference images when generating thumbnails. The model uses your likeness to composite you into the thumbnail.
+These are sent to Higgsfield as reference images (always the first reference, for identity). The model uses your likeness to composite you into the thumbnail.
 
 Tips for best results:
 - Clear, well-lit face

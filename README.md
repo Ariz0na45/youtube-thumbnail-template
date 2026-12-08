@@ -1,29 +1,31 @@
 # YouTube Thumbnail Generator
 
-Generate professional YouTube thumbnails using AI. Produces 4 different concept variations, a comparison grid, and a final 4K version.
+Generate professional YouTube thumbnails with Higgsfield. 4 different scene concepts, a comparison grid, real logos inserted, then your face added and relit.
 
 ## What it does
 
 1. You give a video topic
-2. Claude researches competitor thumbnails in your niche
-3. Designs 4 completely different concepts based on your visual style
-4. Generates drafts (1K) for quick comparison
+2. Claude researches competitor thumbnails in your niche (optional)
+3. Designs 4 different concepts in your visual style
+4. Generates the 4 scenes (no person, no text) and a comparison grid
 5. You pick a direction
-6. Generates final (4K) version
-7. Iterate until perfect
+6. Inserts real logos and screenshots, then adds you (trained Soul, your photos, or your own composite relit)
+7. You add the text in your editor with your brand font
 
 ## Setup
 
 1. Copy to `.claude/skills/youtube-thumbnail/`
 2. Run `cd .claude/skills/youtube-thumbnail && bun install`
-3. Copy `resources/.env.example` to `resources/.env` and add your API keys
-4. Run `/youtube-thumbnail` — Step 00 will configure your visual style
+3. Connect Higgsfield in Claude: Settings > Connectors > Higgsfield
+4. Optional: copy `resources/.env.example` to `resources/.env` and add an Apify token
+5. Run `/youtube-thumbnail` — Step 00 configures your style and your face (Soul training)
 
 ## Requirements
 
 - **bun** runtime
-- **Replicate API token** (required) — for AI image generation
-- **Apify API token** (optional) — for YouTube competitor thumbnail search
+- **Higgsfield connector** with credits (required) — all image generation
+- **Apify API token** (optional) — competitor thumbnail search
+- **python3 + Pillow** (optional) — exact screenshot placement on screens
 
 ## Credits
 
